@@ -39,8 +39,8 @@ dependencies = [
 
 [[package]]
 name = "pulzr-package"
-version = "0.1.0"
-source = "git+https://github.com/pulzar-net/pulzr-package-sdk?tag=v0.5.0#19cb5b1e0e826bb2a5b7184670fb5a294c701996"
+version = "0.2.0"
+source = "git+https://github.com/pulzar-net/pulzr-package-sdk?tag=v0.6.0#91459c768907252616e5e1cc223c9b70adb3ca00"
 dependencies = [
  "base64",
  "serde",
